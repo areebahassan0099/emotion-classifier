@@ -2,7 +2,7 @@
 
 A machine learning web app that reads a short English sentence and predicts which of six emotions it expresses: **sadness, joy, love, anger, fear, surprise**. It shows the predicted class and a confidence score for every emotion.
 
-**Live app:** ADD_YOUR_STREAMLIT_LINK_HERE
+**Live app:** [https://emotion-classifier-fa24-bbd-086.streamlit.app/]
 
 **Author:** Areeba Hassan, COMSATS University
 
