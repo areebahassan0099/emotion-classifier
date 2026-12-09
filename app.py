@@ -66,6 +66,10 @@ if st.button("Predict"):
         st.subheader(f"Predicted emotion: {EMOJI[classes[best]]} {classes[best].capitalize()}")
         st.write(f"Confidence: **{probs[best]:.1%}**")
 
+        if probs[best] < 0.45:
+            st.info("The model is not very confident about this one. "
+                    "Try a sentence with a clearer emotion, like 'I feel ...'.")
+
         st.write("All probabilities:")
         for name, p in sorted(zip(classes, probs), key=lambda x: -x[1]):
             st.write(f"{EMOJI[name]} {name.capitalize()}")
